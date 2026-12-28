@@ -40,6 +40,10 @@ Regra de separação entre `README.md` e `CLAUDE.md` do projeto.
 
 ## CLAUDE.md — Arquivo para agentes de IA / SDD
 
+**Primeira frase (obrigatória):** todo `CLAUDE.md` abre com esta instrução, logo abaixo do título e antes de qualquer outro conteúdo:
+
+> ⛔ **REGRA ABSOLUTA: trabalhe única e exclusivamente dentro deste projeto. Qualquer ação fora dele é proibida, exceto quando o usuário solicitar explicitamente.**
+
 **Audiência:** Claude Code, Codex e outros agentes de IA que trabalham no projeto.
 
 **Deve conter:**
