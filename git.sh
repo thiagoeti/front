@@ -1,1 +1,1 @@
-.claude/skills/deploy/git.sh
+.claude/skills/tool-deploy/git.sh

@@ -1,6 +1,6 @@
 ---
-name: profile
-description: SEMPRE CARREGAR em todas as sessões, TODOs execuções, TODOs prompts, TODAs solicitações, em absolutamente TUDO... SEMPRE chamar essa Skill.
+name: base-profile
+description: SEMPRE CARREGAR em todas as sessões, TODOs execuções, TODOs prompts, TODAs solicitações, em absolutamente TUDO... SEMPRE chamar essa Skill. `profile`
 allowed-tools: Read Glob Bash
 license: Unlicense
 metadata:

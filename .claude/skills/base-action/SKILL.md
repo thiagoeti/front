@@ -1,6 +1,6 @@
 ---
-name: action
-description: SEMPRE CARREGAR em todas as sessões.
+name: base-action
+description: SEMPRE CARREGAR em todas as sessões. `action`
 allowed-tools: Read Glob Bash
 license: Unlicense
 metadata:
