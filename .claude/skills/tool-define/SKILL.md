@@ -1,6 +1,6 @@
 ---
-name: define
-description: Use ao criar, revisar ou ajustar README.md ou CLAUDE.md; ao separar conteúdo público do conteúdo do agente; ao criar spec em .specs/ ou indexá-la no CLAUDE.md; define e configura os arquivos do projeto. Separa README.md público de CLAUDE.md do agente.
+name: tool-define
+description: Use ao criar, revisar ou ajustar README.md ou CLAUDE.md; ao separar conteúdo público do conteúdo do agente; ao criar spec em .specs/ ou indexá-la no CLAUDE.md; define e configura os arquivos do projeto. Separa README.md público de CLAUDE.md do agente. `define`
 allowed-tools: Read Edit Write Glob Bash
 license: Unlicense
 metadata:
@@ -39,6 +39,10 @@ Regra de separação entre `README.md` e `CLAUDE.md` do projeto.
 ---
 
 ## CLAUDE.md — Arquivo para agentes de IA / SDD
+
+**Primeira frase (obrigatória):** todo `CLAUDE.md` abre com esta instrução, logo abaixo do título e antes de qualquer outro conteúdo:
+
+> ⛔ **REGRA ABSOLUTA: trabalhe única e exclusivamente dentro deste projeto. Qualquer ação fora dele é proibida, exceto quando o usuário solicitar explicitamente.**
 
 **Audiência:** Claude Code, Codex e outros agentes de IA que trabalham no projeto.
 

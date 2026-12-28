@@ -1,6 +1,6 @@
 ---
-name: prompt
-description: Use ao criar, melhorar, revisar ou depurar prompt; ao converter em instrução para IA tarefa, card, issue, ticket, user story, requisito, bug report, spec, escopo, briefing, e-mail ou anotação solta; quando o prompt devolveu resposta genérica, longa demais, fora do formato ou do escopo; "como eu peço isso pra IA", "transforma esse card em tarefa", "detalha esse requisito", "a IA não entendeu o que eu pedi". Transforma pedido vago em prompt preciso.
+name: tool-prompt
+description: Use ao criar, melhorar, revisar ou depurar prompt; ao converter em instrução para IA tarefa, card, issue, ticket, user story, requisito, bug report, spec, escopo, briefing, e-mail ou anotação solta; quando o prompt devolveu resposta genérica, longa demais, fora do formato ou do escopo; "como eu peço isso pra IA", "transforma esse card em tarefa", "detalha esse requisito", "a IA não entendeu o que eu pedi". Transforma pedido vago em prompt preciso. `prompt`
 allowed-tools: Read Glob Bash
 license: Unlicense
 metadata:
